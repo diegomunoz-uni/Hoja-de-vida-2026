@@ -12,7 +12,7 @@ public class DatosHojaVida {
     private String telefono = "+57 3135440902";
     private String email = "df.munoz@unimayor.edu.co";
     private String github = "github.com/DiegoMunoz-uni";
-    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
+    private String[] habilidadesTecnicas = {"Phyton", "Base de datos", "Programación", "Estructura de Datos"};
     private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
     private String perfil = "Me gusta mucho la programacion todo lo referentea computadores tanto software como hadware y me gustaria crear algun tipo de empresa de creacion de videojuegos";
