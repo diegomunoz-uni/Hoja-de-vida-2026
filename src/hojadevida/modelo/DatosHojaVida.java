@@ -6,11 +6,11 @@ package hojadevida.modelo;
 public class DatosHojaVida {
 
     // ========== PERSONALIZA TUS DATOS AQUÍ ==========
-    private String nombre = "Diego Fernando Munoz Munoz";
+    private String nombre = "Diego Fernando";
     private String titulo = "Estudiante de Estructura de Datos";
     private String ciudad = "Popayan, Colombia";
     private String telefono = "+57 3135440902";
-    private String email = "df.munoz@unimayor.edu.co";
+    private String email = "dfmuno57@gmail.com";
     private String github = "github.com/DiegoMunoz-uni";
     private String[] habilidadesTecnicas = {"Phyton", "Base de datos", "Programación", "Estructura de Datos"};
     private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
