@@ -14,7 +14,7 @@ public class DatosHojaVida {
     private String github = "github.com/DiegoMunoz-uni";
     private String[] habilidadesTecnicas = {"Phyton", "Base de datos", "Programación", "Estructura de Datos"};
     private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
-    private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
+    private String idiomas = "Español - Nativo\nFrances- Básico (B2)";
     private String perfil = "Me gusta mucho la programacion todo lo referentea computadores tanto software como hadware y me gustaria crear algun tipo de empresa de creacion de videojuegos";
     private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
     private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
